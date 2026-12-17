@@ -2,7 +2,7 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light only">
   <title>Fehler 404</title>
   <link rel="icon" type="image/png" href="fav.png">
@@ -10,9 +10,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
   <style>
-:root {
-    color-scheme: light only;
-}
+  :root {
+      --green: #1f4598;
+      --accent: #e5f1f1;
+      --white: #ffffff;
+      color-scheme: light only;
+    }
   html.menu-active,
   body.menu-active {
   background-color: #1f4598;
@@ -75,12 +78,6 @@
     @font-face {
       font-family: 'head';
       src: url('fonts/head.otf') format('opentype');
-    }
-
-    :root {
-      --green: #1f4598;
-      --accent: #f8efe7;
-      --white: #ffffff;
     }
 
     * {
