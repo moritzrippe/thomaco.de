@@ -6,18 +6,22 @@
   <meta name="color-scheme" content="light only">
   <title>Impressum, Thoma & Co.</title>
   <link rel="icon" type="image/png" href="fav.png">
-  <meta name="theme-color" content="#194026">
+  <meta name="theme-color" content="#e5f1f1">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
   <style>
-:root {
+    :root {
     color-scheme: light only;
+    --green: #1f4598;
+    --accent: #ffffff;
+    --white: #e5f1f1;
 }
-    html.menu-active,
+
+html.menu-active,
   body.menu-active {
-  background-color: #1f4598;
+  background-color: #000064;
   }
-    
+
 .legal {
   max-width: 800px;
   margin: 100px auto 0 auto;
@@ -77,16 +81,11 @@
       src: url('fonts/head.otf') format('opentype');
     }
 
-      @font-face {
+    @font-face {
   font-family: 'copy';
   src: url('fonts/copy.otf') format('opentype');
 }
 
-    :root {
-      --green: #1f4598;
-      --accent: #f8efe7;
-      --white: #ffffff;
-    }
 
     * {
       box-sizing: border-box;
@@ -210,11 +209,11 @@
 
     /* ================= SIDE MENU ================= */
 
-    .side-menu {
+        .side-menu {
   display: none;
   position: fixed;
   inset: 0;
-  background-color: rgba(31, 69, 152, 0.80);
+  background-color: rgba(0, 0, 100, 0.80);
   backdrop-filter: blur(17px);
   -webkit-backdrop-filter: blur(17px);
   z-index: 1050;
@@ -379,11 +378,11 @@
   <section>
     <h1>Widerrufsbelehrung</h1>
 
-        <p>
+    <p>
       Du hast das Recht, innerhalb von 30 Tagen ohne Angabe von Gründen
       diesen Vertrag zu widerrufen.
     </p>
-    
+
     <p>
       Um dein Widerrufsrecht auszuüben, kontaktiere uns bitte innerhalb
       dieser Frist per Mail unter hallo@thomaco.de und teile uns mit,
